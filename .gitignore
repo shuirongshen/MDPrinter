@@ -1,0 +1,9 @@
+# Settings & local runtime outputs
+settings.json
+*.log
+*.pdf
+*.exe
+*.zip
+*.7z
+.DS_Store
+Thumbs.db
